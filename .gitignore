@@ -1,0 +1,5 @@
+config.php
+.env
+*.sql.bak
+Thumbs.db
+desktop.ini
